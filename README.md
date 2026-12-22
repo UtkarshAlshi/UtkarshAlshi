@@ -1,71 +1,27 @@
-<h1 align="center">Hi 👋, I'm Utkarsh Alshi</h1>
+# Hi, I'm Utkarsh
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=UtkarshAlshi&label=Profile%20Views&color=0e75b6&style=flat" alt="UtkarshAlshi" />
-</p>
+I'm a software engineer at Deutsche Bank in Pune. I build backend services and data pipelines in Java, Python and Spring Boot, running on GCP and Kubernetes.
 
----
+## Projects
 
-- 🎓 Computer Science & Engineering graduate from **NIT Raipur**
-- 💡 Passionate about **Data Structures & Algorithms**, **Backend Development**, and **System Design**
-- 🔨 Currently learning and building with **MERN stack**, **Spring Boot**, and exploring **Distributed Systems**
-- 🤝 Actively open to **collaborating on backend projects** and contributing to open source
-- 📫 Reach me at: **utkarshalshi02@gmail.com**
-- 🎸 Fun Fact: *Can lift 165 lbs at the gym, still gets folded in every arm wrestling match.*
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [NetForge](https://github.com/UtkarshAlshi/netforge) | Stateful IPv4 dataplane with NAT, routing, load balancing and live config reload | C++20, XDP/eBPF, DPDK |
+| [Aegis](https://github.com/UtkarshAlshi/aegis) | Identity gateway for OIDC, SAML and mutual TLS, with default-deny policies | Go |
+| [TradeWise](https://github.com/UtkarshAlshi/tradewise-monorepo) | Trading simulator: eight services, strategy backtesting and live alerts | Java, Spring Boot, Kafka, PostgreSQL, Next.js |
+| [FinSight AI](https://github.com/UtkarshAlshi/finsight-ai) | Cited question answering over SEC filings | Python, FastAPI, LangGraph, Qdrant |
 
----
+## Competitive programming
 
-<h3 align="left">Connect with me:</h3>
+[LeetCode Guardian (2241)](https://leetcode.com/u/Everyday_Normal_Guy/) · [Codeforces Expert (1707)](https://codeforces.com/profile/Everyday_Normal_Guy) · [CodeChef 5-star (2045)](https://www.codechef.com/users/utkarshalshi03)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Utkarsh%20Alshi-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/utkarsh-alshi-70b0b6227/)
+## Tools I use
 
----
+**At work:** Java, Spring Boot, Python, Apache Airflow, GCP, Kubernetes, Helm, Argo CD, MongoDB  
+**In projects:** C++, Kafka, PostgreSQL, Redis, FastAPI, Docker, TypeScript
 
-<h3 align="left">⚔️ Coding Profiles:</h3>
+## Reach me
 
-[![Leetcode](https://img.shields.io/badge/-LeetCode-000?style=for-the-badge&logo=Leetcode&logoColor=yellow)](https://leetcode.com/u/Everyday_Normal_Guy/)
-[![CodeChef](https://img.shields.io/badge/-CodeChef-5B4638?style=for-the-badge&logo=CodeChef&logoColor=white)](https://www.codechef.com/users/utkarshalshi03)
-[![Codeforces](https://img.shields.io/badge/-Codeforces-1F8ACB?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com/profile/Everyday_Normal_Guy)
-[![GFG](https://img.shields.io/badge/-GeeksforGeeks-023020?style=for-the-badge&logo=GeeksforGeeks&logoColor=green)](https://auth.geeksforgeeks.org/user/utkarshalshi02/practice/)
+[LinkedIn](https://www.linkedin.com/in/utkarsh-alshi) · [utkarshalshi02@gmail.com](mailto:utkarshalshi02@gmail.com)
 
----
-
-<h3 align="left">💻 Languages & Tools:</h3>
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=blue)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node-dot-js&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=UtkarshAlshi&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=UtkarshAlshi&theme=radical"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UtkarshAlshi&layout=compact&theme=dracula" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://profile-counter.glitch.me/UtkarshAlshi/count.svg" />
-</p>
-
-<p align="center">🐍</p>
-<p align="center">
-  <img src="https://github.com/adityamangal1/adityamangal1/blob/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-<p align="center">🚀 Thanks for visiting! Show some ❤️ by starring and forking my repositories.</p>
+I can lift 165 lbs at the gym and still get folded in every arm wrestling match.
